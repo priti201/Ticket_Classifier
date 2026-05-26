@@ -1,0 +1,6 @@
+ticket,result,confidence
+"Production is completely down, all users affected, need fix now",Priority: P1,0.502
+Some users seeing slow load times on the reports page,UNCERTAIN — flag for human review,0.228
+Can you add a dark mode to the settings?,Priority: P3,0.619
+"Database crashed, revenue loss happening right now",Priority: P1,0.553
+Login works but takes longer than usual for some accounts,UNCERTAIN — flag for human review,0.249
