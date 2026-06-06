@@ -88,4 +88,4 @@ This project mirrors the production ML pipeline I built at Accenture, where a si
 
 ---
 
-*Built by [Priti Nath](https://linkedin.com/in/pritinath) — Data Engineer | priti201.github.io*
+
